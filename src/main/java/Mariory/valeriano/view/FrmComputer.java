@@ -1,7 +1,7 @@
-package vallegrande.edu.pe.view;
+package Mariory.valeriano.view;
 
-import vallegrande.edu.pe.model.Computer;
-import vallegrande.edu.pe.database.ComputerDao;
+import Mariory.valeriano.model.Computer;
+import Mariory.valeriano.database.ComputerDao;
 
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
@@ -160,14 +160,13 @@ public class FrmComputer extends JFrame {
         }
     }
 
-    // Cargar datos en formulario para modificar
     private void cargarParaModificar() {
         try {
             String input = JOptionPane.showInputDialog(this, "Ingresa el código del registro a modificar:");
             if(input == null || input.isEmpty()) return;
 
             int codigo = Integer.parseInt(input);
-            Computer c = computerDao.buscarPorCodigo(codigo); // Debes implementar este método
+            Computer c = computerDao.buscarPorCodigo(codigo);
             if(c != null){
                 codigoActual = c.getCodigo();
                 cbTipoEquipo.setSelectedItem(c.getTipoEquipo());
@@ -286,9 +285,5 @@ public class FrmComputer extends JFrame {
         rbActivo.setSelected(true);
         tableComputers.clearSelection();
         codigoActual = null;
-    }
-
-    public static void main(String[] args) {
-        SwingUtilities.invokeLater(() -> new FrmComputer().setVisible(true));
     }
 }

@@ -1,4 +1,4 @@
-package vallegrande.edu.pe.model;
+package Mariory.valeriano.model;
 
 public class Computer {
     private int codigo;

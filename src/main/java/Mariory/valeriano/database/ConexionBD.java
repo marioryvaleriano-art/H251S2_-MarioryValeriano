@@ -1,4 +1,4 @@
-package vallegrande.edu.pe.database;
+package Mariory.valeriano.database;
 
 import java.sql.Connection;
 import java.sql.DriverManager;

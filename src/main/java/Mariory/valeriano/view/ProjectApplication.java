@@ -1,4 +1,4 @@
-package vallegrande.edu.pe.view;
+package Mariory.valeriano.view;
 
 import javax.swing.SwingUtilities;
 

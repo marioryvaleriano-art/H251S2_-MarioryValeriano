@@ -1,7 +1,7 @@
-package vallegrande.edu.pe.controller;
+package Mariory.valeriano.controller;
 
-import vallegrande.edu.pe.model.Computer;
-import vallegrande.edu.pe.service.ComputerService;
+import Mariory.valeriano.model.Computer;
+import Mariory.valeriano.service.ComputerService;
 
 import java.util.List;
 

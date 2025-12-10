@@ -1,6 +1,6 @@
-package vallegrande.edu.pe.database;
+package Mariory.valeriano.database;
 
-import vallegrande.edu.pe.model.Computer;
+import Mariory.valeriano.model.Computer;
 import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
